@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Split Highlight",
+  "description": "Обводит рамкой активную половину разделённого экрана Chrome.",
+  "version": "0.1.0",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Split Highlight — настройки"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  }
+}

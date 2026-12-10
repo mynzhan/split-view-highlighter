@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Split Highlight — настройки</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 14px/1.5 system-ui, sans-serif; margin: 16px; min-width: 320px; }
+    label { display: flex; align-items: center; gap: 12px; margin: 12px 0; }
+    label span { width: 110px; }
+    input[type="range"] { flex: 1; }
+    #status { margin-top: 16px; padding: 8px 12px; border-radius: 6px; background: rgba(127,127,127,.15); }
+    #saved { opacity: 0; transition: opacity .2s; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <label><span>Цвет полосы</span><input id="color" type="color"></label>
+  <label><span>Толщина линии</span><input id="width" type="range" min="1" max="12"><output id="widthValue"></output>&nbsp;px</label>
+  <label>
+    <span>Когда рисовать</span>
+    <select id="mode">
+      <option value="split">Только в разделённом экране</option>
+      <option value="always">Всегда на активной вкладке</option>
+    </select>
+  </label>
+  <div>Изменения сохраняются сразу<span id="saved">✓</span></div>
+  <div id="status">Проверяю поддержку разделённого экрана…</div>
+  <script src="options.js"></script>
+</body>
+</html>
