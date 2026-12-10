@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Split Highlight",
-  "description": "Обводит рамкой активную половину разделённого экрана Chrome.",
+  "name": "Split View Highlighter",
+  "description": "Показывает синюю линию над активной половиной разделённого экрана (Split View) в Chrome.",
   "version": "0.1.0",
   "permissions": ["storage", "scripting"],
   "host_permissions": ["<all_urls>"],
@@ -16,7 +16,7 @@
     }
   ],
   "action": {
-    "default_title": "Split Highlight — настройки"
+    "default_title": "Split View Highlighter — настройки"
   },
   "options_ui": {
     "page": "options.html",
